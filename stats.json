@@ -1,12 +1,12 @@
 {
-  "totalSolved": 283,
-  "currentStreak": 8,
+  "totalSolved": 284,
+  "currentStreak": 9,
   "maxStreak": 43,
-  "lastSyncDate": "2026-11-20",
+  "lastSyncDate": "2026-11-21",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 132,
-    "medium": 119,
+    "medium": 120,
     "hard": 5,
     "basic": 27
   },
@@ -293,7 +293,8 @@
     "LeetCode_Calculate_Digit_Sum_of_a_String": true,
     "GeeksForGeeks_Remove_Duplicates_from_Linked_List": true,
     "GeeksForGeeks_Cycle_Length_in_Linked_List": true,
-    "LeetCode_Minimum_Number_of_Days_to_Make_m_Bouquets": true
+    "LeetCode_Minimum_Number_of_Days_to_Make_m_Bouquets": true,
+    "GeeksForGeeks_Middle_of_Linked_List": true
   },
   "activityHistory": {
     "2026-07-11": 23,
@@ -413,9 +414,10 @@
     "2026-11-17": 1,
     "2026-11-18": 1,
     "2026-11-19": 1,
-    "2026-11-20": 1
+    "2026-11-20": 1,
+    "2026-11-21": 1
   },
   "todayProblems": [
-    "Minimum Number of Days to Make m Bouquets"
+    "Middle of Linked List"
   ]
 }
