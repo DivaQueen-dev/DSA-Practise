@@ -1,12 +1,12 @@
 {
-  "totalSolved": 285,
-  "currentStreak": 10,
+  "totalSolved": 286,
+  "currentStreak": 11,
   "maxStreak": 43,
-  "lastSyncDate": "2026-11-22",
+  "lastSyncDate": "2026-11-23",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 133,
-    "medium": 120,
+    "medium": 121,
     "hard": 5,
     "basic": 27
   },
@@ -295,7 +295,8 @@
     "GeeksForGeeks_Cycle_Length_in_Linked_List": true,
     "LeetCode_Minimum_Number_of_Days_to_Make_m_Bouquets": true,
     "GeeksForGeeks_Middle_of_Linked_List": true,
-    "LeetCode_Check_if_All_A's_Appears_Before_All_B's": true
+    "LeetCode_Check_if_All_A's_Appears_Before_All_B's": true,
+    "GeeksForGeeks_Linked_List_End_Insertion": true
   },
   "activityHistory": {
     "2026-07-11": 23,
@@ -417,9 +418,10 @@
     "2026-11-19": 1,
     "2026-11-20": 1,
     "2026-11-21": 1,
-    "2026-11-22": 1
+    "2026-11-22": 1,
+    "2026-11-23": 1
   },
   "todayProblems": [
-    "Check if All A's Appears Before All B's"
+    "Linked List End Insertion"
   ]
 }
