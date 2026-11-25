@@ -85,3 +85,4 @@
 | 83 | [Middle of Linked List](./GeeksForGeeks/Medium/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Medium | 21 Nov 2026 | 09:20 pm |
 | 84 | [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20A's%20Appears%20Before%20All%20B's) | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | 22 Nov 2026 | 10:22 am |
 | 85 | [Linked List End Insertion](./GeeksForGeeks/Medium/Linked%20List%20End%20Insertion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1) | Medium | 23 Nov 2026 | 07:23 pm |
+| 86 | [Maximum Subarray With Equal Products](./LeetCode/Easy/Maximum%20Subarray%20With%20Equal%20Products) | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | 25 Nov 2026 | 02:11 pm |
