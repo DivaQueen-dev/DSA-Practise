@@ -1,0 +1,13 @@
+# Circular Linked List Traversal
+
+## Difficulty: Basic
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1)
+
+## Solved On
+27 Nov 2026 at 07:59 pm
+
+<h2><a href="https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1">Circular Linked List Traversal</a></h2><h3>Difficulty Level: Basic</h3><hr><p><span style="font-size: 14pt;">Given the <strong>head</strong> of a circular linked list, <strong data-path-to-node="3,0" data-index-in-node="47">print</strong> the data of the nodes in the linked list starting from the head node, traversing the list exactly once.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input:<br> </strong><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/909660/Web/Other/blobid0_1756106050.webp" width="348" height="86"><strong><br></strong></span><span style="font-size: 18px;"><strong>Output: </strong></span><span style="font-size: 14pt;">1 7 8 10<br><strong>Explanation: </strong>The traversal begins at the head node 1, then subsequent nodes 7, 8, and 10.</span> </pre><pre><span style="font-size: 18px;"><strong>Input:<br> </strong><img style="font-size: 14pt;" src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/909660/Web/Other/blobid2_1756106068.webp" width="400" height="83"><strong><br></strong></span><span style="font-size: 18px;"><strong>Output: </strong></span><span style="font-size: 14pt;">2 5 7 8 10<br><strong>Explanation: </strong>The traversal begins at head node 2, then subsequent nodes 5, 7, 8, and 10.</span> </pre><p><span style="font-size: 18px;"><strong>Constraints:&nbsp;</strong><br><span style="font-size: 14pt;">1 </span><span style="background-color: #ffffff; color: #001d35; font-family: 'Google Sans', Arial, sans-serif; font-size: 18px;">≤ </span><span style="font-size: 14pt;">number of nodes</span><span style="font-size: 14pt;"> </span><span style="background-color: #ffffff; color: #001d35; font-family: 'Google Sans', Arial, sans-serif; font-size: 18px;">≤</span><span style="font-size: 14pt;"> 50</span><sup><br></sup><span style="font-size: 14pt;">0 </span><span style="background-color: #ffffff; color: #001d35; font-family: 'Google Sans', Arial, sans-serif; font-size: 18px;">≤ </span><span style="font-size: 14pt;">node -&gt; data </span><span style="background-color: #ffffff; color: #001d35; font-family: 'Google Sans', Arial, sans-serif; font-size: 18px;">≤</span><span style="font-size: 14pt;"> 500</span></span></p>

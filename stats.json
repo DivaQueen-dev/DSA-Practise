@@ -1,14 +1,14 @@
 {
-  "totalSolved": 288,
-  "currentStreak": 2,
+  "totalSolved": 289,
+  "currentStreak": 3,
   "maxStreak": 43,
-  "lastSyncDate": "2026-11-26",
+  "lastSyncDate": "2026-11-27",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 135,
     "medium": 121,
     "hard": 5,
-    "basic": 27
+    "basic": 28
   },
   "syncedProblems": {
     "LeetCode_Exactly_One_Consecutive_Set_Bits_Pair": true,
@@ -298,7 +298,8 @@
     "LeetCode_Check_if_All_A's_Appears_Before_All_B's": true,
     "GeeksForGeeks_Linked_List_End_Insertion": true,
     "LeetCode_Maximum_Subarray_With_Equal_Products": true,
-    "LeetCode_Stone_Removal_Game": true
+    "LeetCode_Stone_Removal_Game": true,
+    "GeeksForGeeks_Circular_Linked_List_Traversal": true
   },
   "activityHistory": {
     "2026-07-11": 23,
@@ -423,9 +424,10 @@
     "2026-11-22": 1,
     "2026-11-23": 1,
     "2026-11-25": 1,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-11-27": 1
   },
   "todayProblems": [
-    "Stone Removal Game"
+    "Circular Linked List Traversal"
   ]
 }

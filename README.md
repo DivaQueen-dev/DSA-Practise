@@ -87,3 +87,4 @@
 | 85 | [Linked List End Insertion](./GeeksForGeeks/Medium/Linked%20List%20End%20Insertion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1) | Medium | 23 Nov 2026 | 07:23 pm |
 | 86 | [Maximum Subarray With Equal Products](./LeetCode/Easy/Maximum%20Subarray%20With%20Equal%20Products) | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | 25 Nov 2026 | 02:11 pm |
 | 87 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 26 Nov 2026 | 10:25 pm |
+| 88 | [Circular Linked List Traversal](./GeeksForGeeks/Basic/Circular%20Linked%20List%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1) | Basic | 27 Nov 2026 | 07:59 pm |
