@@ -89,3 +89,4 @@
 | 87 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 26 Nov 2026 | 10:25 pm |
 | 88 | [Circular Linked List Traversal](./GeeksForGeeks/Basic/Circular%20Linked%20List%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1) | Basic | 27 Nov 2026 | 07:59 pm |
 | 89 | [Quick Sort on Linked List](./GeeksForGeeks/Medium/Quick%20Sort%20on%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/quick-sort-on-linked-list/1) | Medium | 30 Nov 2026 | 09:14 pm |
+| 90 | [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) | [LeetCode](https://leetcode.com/problems/length-of-last-word/) | Easy | 01 Dec 2026 | 10:19 pm |
