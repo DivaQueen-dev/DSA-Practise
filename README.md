@@ -91,3 +91,4 @@
 | 89 | [Quick Sort on Linked List](./GeeksForGeeks/Medium/Quick%20Sort%20on%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/quick-sort-on-linked-list/1) | Medium | 30 Nov 2026 | 09:14 pm |
 | 90 | [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) | [LeetCode](https://leetcode.com/problems/length-of-last-word/) | Easy | 01 Dec 2026 | 10:19 pm |
 | 91 | [First Negative in Windows of Size K](./GeeksForGeeks/Medium/First%20Negative%20in%20Windows%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1) | Medium | 02 Dec 2026 | 08:50 pm |
+| 92 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 03 Dec 2026 | 08:29 pm |

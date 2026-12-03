@@ -1,12 +1,12 @@
 {
-  "totalSolved": 292,
-  "currentStreak": 3,
+  "totalSolved": 293,
+  "currentStreak": 4,
   "maxStreak": 43,
-  "lastSyncDate": "2026-12-02",
+  "lastSyncDate": "2026-12-03",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 136,
-    "medium": 123,
+    "medium": 124,
     "hard": 5,
     "basic": 28
   },
@@ -302,7 +302,8 @@
     "GeeksForGeeks_Circular_Linked_List_Traversal": true,
     "GeeksForGeeks_Quick_Sort_on_Linked_List": true,
     "LeetCode_Length_of_Last_Word": true,
-    "GeeksForGeeks_First_Negative_in_Windows_of_Size_K": true
+    "GeeksForGeeks_First_Negative_in_Windows_of_Size_K": true,
+    "LeetCode_Ugly_Number_III": true
   },
   "activityHistory": {
     "2026-07-11": 23,
@@ -431,9 +432,10 @@
     "2026-11-27": 1,
     "2026-11-30": 1,
     "2026-12-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
   "todayProblems": [
-    "First Negative in Windows of Size K"
+    "Ugly Number III"
   ]
 }
