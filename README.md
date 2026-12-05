@@ -93,3 +93,4 @@
 | 91 | [First Negative in Windows of Size K](./GeeksForGeeks/Medium/First%20Negative%20in%20Windows%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1) | Medium | 02 Dec 2026 | 08:50 pm |
 | 92 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 03 Dec 2026 | 08:29 pm |
 | 93 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 08:18 pm |
+| 94 | [Longest Subarray Sum Divisible by K](./GeeksForGeeks/Medium/Longest%20Subarray%20Sum%20Divisible%20by%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-subarray-with-sum-divisible-by-k1259/1?page=1&category=sliding-window&sortBy=) | Medium | 05 Dec 2026 | 10:07 pm |
