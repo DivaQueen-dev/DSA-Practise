@@ -97,3 +97,4 @@
 | 95 | [Longest Substring with Distinct Characters](./GeeksForGeeks/Medium/Longest%20Substring%20with%20Distinct%20Characters) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1) | Medium | 06 Dec 2026 | 09:47 pm |
 | 96 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 08:50 pm |
 | 97 | [Longest Subarray with Sum K](./GeeksForGeeks/Medium/Longest%20Subarray%20with%20Sum%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1?page=1&category=sliding-window&sortBy=) | Medium | 10 Dec 2026 | 08:20 pm |
+| 98 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:27 pm |
