@@ -99,3 +99,4 @@
 | 97 | [Longest Subarray with Sum K](./GeeksForGeeks/Medium/Longest%20Subarray%20with%20Sum%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1?page=1&category=sliding-window&sortBy=) | Medium | 10 Dec 2026 | 08:20 pm |
 | 98 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:27 pm |
 | 99 | [Divide Array into Pairs with Sum Divisible by K](./GeeksForGeeks/Medium/Divide%20Array%20into%20Pairs%20with%20Sum%20Divisible%20by%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-pair-sum-divisibility-problem3257/1) | Medium | 14 Dec 2026 | 09:29 pm |
+| 100 | [Copy List with Random Pointer](./LeetCode/Medium/Copy%20List%20with%20Random%20Pointer) | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | 15 Dec 2026 | 09:08 pm |
