@@ -100,3 +100,4 @@
 | 98 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:27 pm |
 | 99 | [Divide Array into Pairs with Sum Divisible by K](./GeeksForGeeks/Medium/Divide%20Array%20into%20Pairs%20with%20Sum%20Divisible%20by%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-pair-sum-divisibility-problem3257/1) | Medium | 14 Dec 2026 | 09:29 pm |
 | 100 | [Copy List with Random Pointer](./LeetCode/Medium/Copy%20List%20with%20Random%20Pointer) | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | 15 Dec 2026 | 09:08 pm |
+| 101 | [Count Distinct Elements in Every Window](./GeeksForGeeks/Medium/Count%20Distinct%20Elements%20in%20Every%20Window) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1) | Medium | 16 Dec 2026 | 08:56 pm |
