@@ -102,3 +102,4 @@
 | 100 | [Copy List with Random Pointer](./LeetCode/Medium/Copy%20List%20with%20Random%20Pointer) | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | 15 Dec 2026 | 09:08 pm |
 | 101 | [Count Distinct Elements in Every Window](./GeeksForGeeks/Medium/Count%20Distinct%20Elements%20in%20Every%20Window) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-distinct-elements-in-every-window/1) | Medium | 16 Dec 2026 | 08:56 pm |
 | 102 | [Check K-th Bit](./GeeksForGeeks/Medium/Check%20K-th%20Bit) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1) | Medium | 17 Dec 2026 | 02:51 pm |
+| 103 | [Remove Duplicates Sorted Array](./GeeksForGeeks/Easy/Remove%20Duplicates%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1) | Easy | 17 Dec 2026 | 03:48 pm |
