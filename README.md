@@ -104,3 +104,4 @@
 | 102 | [Check K-th Bit](./GeeksForGeeks/Medium/Check%20K-th%20Bit) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1) | Medium | 17 Dec 2026 | 02:51 pm |
 | 103 | [Remove Duplicates Sorted Array](./GeeksForGeeks/Easy/Remove%20Duplicates%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1) | Easy | 17 Dec 2026 | 03:48 pm |
 | 104 | [Odd or Even](./GeeksForGeeks/Medium/Odd%20or%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | Medium | 18 Dec 2026 | 10:29 pm |
+| 105 | [Toggle Case](./GeeksForGeeks/Medium/Toggle%20Case) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/toggle-case/1) | Medium | 18 Dec 2026 | 10:30 pm |
