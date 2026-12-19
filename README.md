@@ -105,3 +105,4 @@
 | 103 | [Remove Duplicates Sorted Array](./GeeksForGeeks/Easy/Remove%20Duplicates%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1) | Easy | 17 Dec 2026 | 03:48 pm |
 | 104 | [Odd or Even](./GeeksForGeeks/Medium/Odd%20or%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | Medium | 18 Dec 2026 | 10:29 pm |
 | 105 | [Toggle Case](./GeeksForGeeks/Medium/Toggle%20Case) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/toggle-case/1) | Medium | 18 Dec 2026 | 10:30 pm |
+| 106 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 04:06 pm |
