@@ -106,3 +106,4 @@
 | 104 | [Odd or Even](./GeeksForGeeks/Medium/Odd%20or%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | Medium | 18 Dec 2026 | 10:29 pm |
 | 105 | [Toggle Case](./GeeksForGeeks/Medium/Toggle%20Case) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/toggle-case/1) | Medium | 18 Dec 2026 | 10:30 pm |
 | 106 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 04:06 pm |
+| 107 | [Missing Element in Range](./GeeksForGeeks/Medium/Missing%20Element%20in%20Range) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-element-in-range/1) | Medium | 20 Dec 2026 | 09:51 pm |
