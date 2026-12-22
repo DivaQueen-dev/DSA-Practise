@@ -1,12 +1,12 @@
 {
-  "totalSolved": 308,
-  "currentStreak": 8,
+  "totalSolved": 309,
+  "currentStreak": 1,
   "maxStreak": 43,
-  "lastSyncDate": "2026-12-20",
+  "lastSyncDate": "2026-12-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 140,
-    "medium": 135,
+    "medium": 136,
     "hard": 5,
     "basic": 28
   },
@@ -318,7 +318,8 @@
     "GeeksForGeeks_Odd_or_Even": true,
     "GeeksForGeeks_Toggle_Case": true,
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
-    "GeeksForGeeks_Missing_Element_in_Range": true
+    "GeeksForGeeks_Missing_Element_in_Range": true,
+    "LeetCode_K-th_Symbol_in_Grammar": true
   },
   "activityHistory": {
     "2026-07-11": 23,
@@ -461,9 +462,10 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "Missing Element in Range"
+    "K-th Symbol in Grammar"
   ]
 }
