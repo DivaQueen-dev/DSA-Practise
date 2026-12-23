@@ -108,3 +108,4 @@
 | 106 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 04:06 pm |
 | 107 | [Missing Element in Range](./GeeksForGeeks/Medium/Missing%20Element%20in%20Range) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-element-in-range/1) | Medium | 20 Dec 2026 | 09:51 pm |
 | 108 | [K-th Symbol in Grammar](./LeetCode/Medium/K-th%20Symbol%20in%20Grammar) | [LeetCode](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Medium | 22 Dec 2026 | 03:24 pm |
+| 109 | [Factorial](./GeeksForGeeks/Medium/Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/factorial5739/1) | Medium | 23 Dec 2026 | 10:50 pm |
