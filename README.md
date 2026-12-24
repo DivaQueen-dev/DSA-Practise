@@ -109,3 +109,4 @@
 | 107 | [Missing Element in Range](./GeeksForGeeks/Medium/Missing%20Element%20in%20Range) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-element-in-range/1) | Medium | 20 Dec 2026 | 09:51 pm |
 | 108 | [K-th Symbol in Grammar](./LeetCode/Medium/K-th%20Symbol%20in%20Grammar) | [LeetCode](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Medium | 22 Dec 2026 | 03:24 pm |
 | 109 | [Factorial](./GeeksForGeeks/Medium/Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/factorial5739/1) | Medium | 23 Dec 2026 | 10:50 pm |
+| 110 | [Sum of Subarray Extremum Ratios I](./LeetCode/Easy/Sum%20of%20Subarray%20Extremum%20Ratios%20I) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Easy | 24 Dec 2026 | 09:10 pm |
