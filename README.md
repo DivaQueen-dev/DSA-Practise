@@ -110,3 +110,4 @@
 | 108 | [K-th Symbol in Grammar](./LeetCode/Medium/K-th%20Symbol%20in%20Grammar) | [LeetCode](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Medium | 22 Dec 2026 | 03:24 pm |
 | 109 | [Factorial](./GeeksForGeeks/Medium/Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/factorial5739/1) | Medium | 23 Dec 2026 | 10:50 pm |
 | 110 | [Sum of Subarray Extremum Ratios I](./LeetCode/Easy/Sum%20of%20Subarray%20Extremum%20Ratios%20I) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Easy | 24 Dec 2026 | 09:10 pm |
+| 111 | [Total Character Score](./LeetCode/Easy/Total%20Character%20Score) | [LeetCode](https://leetcode.com/problems/total-character-score/) | Easy | 26 Dec 2026 | 02:31 pm |
